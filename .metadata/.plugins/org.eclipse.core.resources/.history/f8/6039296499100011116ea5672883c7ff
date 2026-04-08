@@ -1,0 +1,38 @@
+package com.version;
+public class Emp {
+	private int id;
+	private String name;
+	private double sal;
+	public Emp() {
+		System.out.println("hi");
+	}
+	
+	public Emp(int id) {
+		System.out.println("1 parameter");
+	}
+	
+	public int getId() {
+		return id;
+	}
+	public void setId(int id) {
+		this.id = id;
+	}
+	public String getName() {
+		return name;
+	}
+	public void setName(String name) {
+		this.name = name;
+	}
+	public double getSal() {
+		return sal;
+	}
+	public void setSal(double sal) {
+		this.sal = sal;
+	}
+	
+	public double bonos() {
+		return 0.1 * sal;
+		
+	}
+	
+}

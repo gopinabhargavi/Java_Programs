@@ -1,0 +1,19 @@
+package com.version7;
+public class Employee {
+	private int id;
+	private String name;
+	private double salary;
+	
+	public Employee(int id, String name, double salary) {
+		super();//Object() --if class is not inherited from another class then it is object class
+		this.id = id;
+		this.name = name;
+		this.salary = salary;
+	}
+	
+	@Override
+	public String toString() {
+		return id+" "+name+" "+salary;
+	}
+	
+}

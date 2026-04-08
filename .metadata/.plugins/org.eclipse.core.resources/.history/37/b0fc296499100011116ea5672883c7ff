@@ -1,0 +1,12 @@
+package com.version;
+public class Test {
+	public static void main(String[] args) {
+	Man obj = new Man(1);
+	obj.setId(1);
+	obj.setName("jk");
+	obj.setSal(90000.00);
+	obj.bonos();
+	System.out.println(obj.getId()+" "+obj.getName()+" "+obj.getSal()+" "+obj.bonos());
+	}
+
+}

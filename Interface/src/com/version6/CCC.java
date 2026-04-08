@@ -1,0 +1,4 @@
+package com.version6;
+public class CCC extends AAA implements BBB {
+// first we need to extend then we can implements
+}

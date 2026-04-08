@@ -1,0 +1,12 @@
+package com.view;
+import java.util.Scanner;
+
+import com.service.BankingServcie;
+public class BankingManagementSystem {
+	public static void main(String[] args) {
+		BankingServcie service = new BankingServcie();
+		Scanner obj = new Scanner(System.in);
+
+	}
+
+}

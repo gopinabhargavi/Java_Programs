@@ -1,0 +1,27 @@
+package com.view;
+import java.util.Scanner;
+import com.service.BankingServcie;
+public class BankingManagementSystem {
+	public static void main(String[] args) {
+		BankingServcie service = new BankingServcie();
+		Scanner obj = new Scanner(System.in);
+		int choice = 0;
+		while(true) {
+			System.out.println("*************************************");
+			System.out.println("*************************************");
+			System.out.println("*********** Welcome to **************");
+			System.out.println("*******Banking Managemt System ******");
+			System.out.println("******** 1. Create Customer *********");
+			System.out.println("******** 2. Create Account  *********");
+			System.out.println("******** 3. Deposit Amount  *********");
+			System.out.println("******** 4. Withdraw Amount *********");
+			System.out.println("******** 5. View Balance    *********");
+			System.out.println("******** 6. View Accounts   *********");
+			System.out.println("******** 7. EXIT            *********");
+			System.out.println("*************************************");
+			System.out.println("*************************************");
+		}
+
+	}
+
+}

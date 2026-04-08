@@ -1,0 +1,28 @@
+
+public class Emp {
+	int id;
+	String name;
+	public Emp(int id,String name) {
+		this.id = id;
+		this.name=name;
+	}
+	@Override
+	public String toString() {
+		return id +" "+ name;
+	}
+	@Override
+	public boolean equals(Object obj) {
+		if(obj == null) {
+			return false;
+		}else if(this.getClass()!=obj.getClass()) {
+			return false;
+		}else {
+			Emp e=(Emp)obj;
+			if(this.id == e.id && this.name == e.name) {
+				return true;
+			}else {
+				return false;
+			}
+		}
+	}
+}

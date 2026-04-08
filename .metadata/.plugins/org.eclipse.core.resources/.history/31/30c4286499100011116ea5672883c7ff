@@ -1,0 +1,19 @@
+
+public class Test {
+
+	public static void main(String[] args) {
+		Emp obj = new Emp(12,"jimin");
+		Emp obj1 = new Emp(12,"jimin");
+		
+		System.out.println(obj);
+		System.out.println(obj1);
+		
+		System.out.println(obj.equals(obj1));
+		
+		System.out.println(obj.equals(null));
+		
+		Thread t = new Thread();
+		System.out.println(obj.equals(t));
+	}
+
+}

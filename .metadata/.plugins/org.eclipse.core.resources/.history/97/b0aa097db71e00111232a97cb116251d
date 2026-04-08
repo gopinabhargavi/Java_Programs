@@ -1,0 +1,24 @@
+package com.strings;
+public class Ex1 {
+	public static void main(String[] args) {
+		
+		String fname = "Jimin ";
+		String lname = "Park";
+		String fullname = fname.concat(lname);
+		System.out.println(fullname);
+		
+		String a = "I love to watch Korean Dramas";
+		int lengthResult = a.length();
+		System.out.println(lengthResult);
+		
+		String b = "I love to watch Korean Dramas";
+		String arr[] = b.split(" ");
+		System.out.println(arr.length);
+		
+		
+		
+		
+
+	}
+
+}

@@ -1,0 +1,17 @@
+package com.version1;
+
+public class J extends S {
+	private String dop;
+	
+	public void setDOP(String dop) {
+		this.dop = dop;
+	}
+	
+	public String getDOP() {
+		return dop;
+	}
+ @Override
+ public double bonos() {
+	 return 2 * super.bonos();
+ }
+}

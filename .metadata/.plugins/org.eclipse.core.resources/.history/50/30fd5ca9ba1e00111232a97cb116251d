@@ -1,0 +1,58 @@
+package com.strings;
+public class Ex1 {
+	public static void main(String[] args) {
+		
+		String fname = "Jimin ";
+		String lname = "Park";
+		String fullname = fname.concat(lname);
+		System.out.println(fullname);
+		
+		String a = "I love to watch Korean Dramas";
+		int lengthResult = a.length();
+		System.out.println(lengthResult);
+		
+		String b = "I love to watch Korean Dramas";
+		String arr[] = b.split(" ");
+		System.out.println(arr.length);
+		for(String x : arr) {
+			System.out.println(x);
+		}
+		
+		String c = "Jimin is from Bts member and Jimin is my bias";
+		int r = c.indexOf("Jimin");
+		System.out.println(r);
+		r = c.lastIndexOf("Jimin");
+		System.out.println(r);
+		
+		String name1 = "Jimin Bts";
+		String name2 = "Jimin Bts";
+		
+		String name3 = new String("Jk Bts");
+		String name4 = new String("Jk Bts");
+		
+		System.out.println(name1.equals(name2));
+		System.out.println(name1 == name2);
+		
+		System.out.println(name3.equals(name4));
+		System.out.println(name3 == name4);
+		
+		String d = "  Variety Vignesh   ";
+		String rr = d.trim();
+		System.out.println(rr);
+		
+		String name5 = "Jimin Bts";
+		String name6 = "Jimin Bts";
+		String name7 = "JIMIN BTS";
+		
+		System.out.println(name5.equals(name6));
+		System.out.println(name5.equalsIgnoreCase(name7));
+		
+		System.out.println(a.contains("Korean"));
+	
+		
+		
+		
+
+	}
+
+}

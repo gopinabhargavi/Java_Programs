@@ -1,0 +1,15 @@
+package com.version1;
+public class T {
+	public static void main(String[] args) {
+		
+		S obj = new J();
+		obj.setSal(90000.00);
+		System.out.println(obj.getSal());
+		System.out.println(obj.bonos());
+		((J)obj).setDOP("12/09/2002");
+		System.out.println(((J)obj).getDOP());
+		
+
+	}
+
+}

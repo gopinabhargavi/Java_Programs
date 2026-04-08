@@ -1,0 +1,13 @@
+package com.service;
+import java.util.LinkedHashMap;
+import com.model.Account;
+import com.model.Customer;
+
+public class BankingServcie {
+	private LinkedHashMap<String, Customer> customers;
+	private LinkedHashMap<String, Account> accounts;
+	public BankingServcie() {
+		customers = new LinkedHashMap<String, Customer>();
+		accounts = new LinkedHashMap<String, Account>();
+	}
+}

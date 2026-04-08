@@ -1,0 +1,17 @@
+package com.date;
+
+import java.text.SimpleDateFormat;
+import java.util.Date;
+
+public class DateExample {
+	public static void main(String[] args) {
+		
+		Date obj = new Date();
+		System.out.println(obj);
+		
+		SimpleDateFormat format1 = new SimpleDateFormat("dd/MM/yyyy HH:mm:ss");
+		String date = format1.format(obj);
+		System.out.println(date);
+	} 
+
+}

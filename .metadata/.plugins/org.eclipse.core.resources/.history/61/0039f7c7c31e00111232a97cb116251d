@@ -1,0 +1,36 @@
+package com.strings;
+
+import java.util.Scanner;
+
+public class Ex2 {
+	public static void combine(String s1, String s2) {
+		int length1 = s1.length();
+		int length2 = s2.length();
+		int maxlength = length1 > length2 ?length1 : length2;
+		
+		String combinedString = "";
+		for(int i =0 ; i < maxlength; i++) {
+			if(i < length1) {
+				combinedString = combinedString + s1.charAt(i);
+			}
+			if(i < length2) {
+				combinedString = combinedString + s2.charAt(i);
+			}
+			
+		}
+		System.out.println(combinedString);
+	}
+
+	public static void main(String[] args) {
+		
+		Scanner obj = new Scanner(System.in);
+		System.out.println("enter first string: ");
+		String s1 = obj.next();
+		
+		System.out.println("enter second string: ");
+		String s2 = obj.next();
+		combine(s1,s2);
+
+	}
+
+}

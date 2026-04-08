@@ -1,0 +1,17 @@
+package com.version;
+public class Man extends Emp {
+	public Man() {
+		super();
+		System.out.println("hello");
+	}
+	
+	public Man(int id) {
+		super( id);
+		System.out.println("1 para in man class");
+	}
+	
+	@Override
+	public double bonos() {
+		return 2 * super.bonos();
+	}
+}

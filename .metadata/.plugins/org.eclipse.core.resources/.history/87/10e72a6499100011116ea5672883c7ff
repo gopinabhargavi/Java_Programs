@@ -1,0 +1,21 @@
+package com.version1;
+public class S {
+	private int id;
+	private double sal;
+	public int getId() {
+		return id;
+	}
+	public void setId(int id) {
+		this.id = id;
+	}
+	public double getSal() {
+		return sal;
+	}
+	public void setSal(double sal) {
+		this.sal = sal;
+	}
+	
+	public double bonos() {
+		return 0.1*sal;
+	}
+}

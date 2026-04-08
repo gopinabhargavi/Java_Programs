@@ -1,0 +1,25 @@
+package com.version3;
+import java.util.HashMap;
+public class HashMapExample {
+	public static void main(String[] args) {
+		
+		HashMap<String, String> students = new HashMap<String, String>();
+		
+		students.put("21QU1A577", "Danger David");
+		students.put("21QU1A516", "Variety Vignesh");
+		students.put("21QU1A511", "Bull Bull Bhargavi");
+		students.put("21QU1A501", "Kantri Koushik");
+		
+		
+		students.put(null, "Danger Navya");
+		students.put(null, "Bobbatla Bhavana");
+		
+		
+		students.put("21QU1A588", null);
+		students.put("21QU1A599", null);
+		
+		System.out.println(students);
+
+	}
+
+}

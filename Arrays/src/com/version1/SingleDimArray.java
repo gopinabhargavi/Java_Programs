@@ -1,0 +1,19 @@
+package com.version1;
+public class SingleDimArray {
+	public static void main(String[] args) {
+		
+		int arr[] = new int[5];
+		
+		System.out.println(arr[0]);
+		System.out.println(arr[1]);
+		System.out.println(arr[2]);
+		System.out.println(arr[3]);
+		System.out.println(arr[4]);
+		
+		
+		for(int index = 0; index <= arr.length-1; index++) {
+			System.out.print(arr[index]+ " ");
+		}
+	}
+
+}

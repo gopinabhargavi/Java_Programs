@@ -1,0 +1,8 @@
+package com.model;
+public class CurrentAccount extends Account {
+
+	public CurrentAccount(String accountNumber, Customer customer, double balance) {
+		super(accountNumber, customer, balance);
+	}
+
+}

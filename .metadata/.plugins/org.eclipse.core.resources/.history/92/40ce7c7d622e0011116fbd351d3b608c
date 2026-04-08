@@ -1,0 +1,30 @@
+package com.service;
+import java.util.LinkedHashMap;
+import com.model.Account;
+import com.model.Customer;
+public class BankingServcie {
+	private LinkedHashMap<String, Customer> customers;
+	private LinkedHashMap<String, Account> accounts;
+	public BankingServcie() {
+		customers = new LinkedHashMap<String, Customer>();
+		accounts = new LinkedHashMap<String, Account>();
+	}
+	public void createCustomer(String cus_id, String cus_name) {
+		if(customers.containsKey(cus_id)) {
+			System.out.println("Customer id already exist....");
+		}else {
+			Customer obj = new Customer(cus_id, cus_name);
+			customers.put(cus_id, obj);
+			System.out.println("Customer created Successfully....");
+		}
+		
+	}
+	public void createAccount(String cus_id,  String acc_type,String acc_number, double balance) {
+		if(customers.containsKey(cus_id)) {
+			
+		}else {
+			System.out.println("Customer id not exist....");
+		}
+		
+	}
+}
