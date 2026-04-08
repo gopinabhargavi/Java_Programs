@@ -5,7 +5,7 @@ import java.util.Scanner;
 public class Addition {
 
 	public static void main(String[] args) {
-		
+		// Sysout called
 		Scanner obj = new Scanner(System.in);
 		
 		System.out.println("Enter a value:");
