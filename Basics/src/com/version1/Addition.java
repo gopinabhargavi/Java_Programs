@@ -6,6 +6,7 @@ public class Addition {
 
 	public static void main(String[] args) {
 		// Sysout called
+		//\object created
 		Scanner obj = new Scanner(System.in);
 		
 		System.out.println("Enter a value:");
